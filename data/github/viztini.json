@@ -1,0 +1,17 @@
+[
+  {
+    "title": "Fedora Hyprland on ThinkPad, cherry blossom + TrackPoint red",
+    "author": "viztini",
+    "date": "2026-12-19",
+    "preview_image": "https://github.com/viztini/dotfiles/raw/main/screenshots/workspace-3-terminal.png",
+    "gallery_images": [
+      "https://github.com/viztini/dotfiles/raw/main/screenshots/workspace-3-empty.png",
+      "https://github.com/viztini/dotfiles/raw/main/screenshots/lock-screen.png"
+    ],
+    "github_url": "https://github.com/viztini/dotfiles",
+    "wm": "hyprland",
+    "distro": "fedora",
+    "colorscheme": "cherry blossom + trackpoint red",
+    "utils_used": ["Waybar", "Kitty", "Rofi", "swaync", "wlogout", "matugen", "Hyprlock", "fastfetch", "cava"]
+  }
+]
