@@ -1,0 +1,16 @@
+[
+  {
+    "title": "tacto: desktop shell for Hyprland built with Quickshell, inspired by Nothing OS",
+    "author": "gerolheld",
+    "date": "2026-12-30",
+    "preview_image": "https://raw.githubusercontent.com/gerolheld/tacto/main/docs/img/en-desktop.webp",
+    "gallery_images": [
+      "https://raw.githubusercontent.com/gerolheld/tacto/main/docs/img/en-clay.webp",
+      "https://raw.githubusercontent.com/gerolheld/tacto/main/docs/img/en-dash.webp"
+    ],
+    "github_url": "https://github.com/gerolheld/tacto",
+    "wm": "hyprland",
+    "distro": "cachyos",
+    "utils_used": ["Quickshell"]
+  }
+]
